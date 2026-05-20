@@ -27,7 +27,6 @@ photo_images = [ImageTk.PhotoImage(image) for image in images]
 label = tk.Label(root)
 label.pack()
 
-# cycle through images
 slideshow = cycle(photo_images)
 
 def update_image():
